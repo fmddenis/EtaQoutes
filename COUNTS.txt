@@ -1,0 +1,87 @@
+Life: 1000
+Motivation: 1000
+Success: 1000
+Money & Wealth: 1000
+Business & Hustle: 1000
+Wisdom: 1000
+Happiness: 1000
+Positive Thinking: 1000
+Self-Love: 1000
+Confidence: 1000
+Attitude: 1000
+Discipline: 1000
+Patience: 1000
+Gratitude: 1000
+Hope: 1000
+Faith & Prayer: 1000
+Peace of Mind: 1000
+Healing: 1000
+Never Give Up: 1000
+Leadership: 1000
+Education & Study: 1000
+Work & Career: 1000
+Health & Fitness: 1000
+Time: 1000
+Change: 1000
+Courage: 1000
+Kindness: 1000
+Karma: 1000
+Truth: 1000
+Deep Thoughts: 1000
+== Life & Mindset: 30000
+Love: 1000
+Romantic: 1000
+Marriage: 1000
+Husband & Wife: 1000
+Relationship: 1000
+Friendship: 1000
+Family: 1000
+Mother: 1000
+Father: 1000
+Children: 1000
+Missing You: 1000
+Heartbreak & Breakup: 1000
+Apology & Forgiveness: 1000
+Trust: 1000
+Long Distance: 1000
+Wedding: 1000
+Anniversary: 1000
+== Love & Family: 17000
+Funny: 1000
+Sarcastic: 1000
+Savage (clean): 1000
+Pidgin Humour: 1000
+African Proverbs: 1000
+Alone & Lonely: 1000
+Sad: 1000
+Fake Friends: 1000
+Travel: 1000
+Food: 1000
+Music: 1000
+Sports: 1000
+Nature: 1000
+Youth: 1000
+Old Age: 1000
+== Fun & Social: 15000
+Birthday: 1000
+Good Morning: 1000
+Good Night: 1000
+Weekend: 1000
+Monday Motivation: 1000
+New Month: 1000
+Congratulations: 1000
+Thank You: 1000
+Get Well Soon: 1000
+Condolence & Sympathy: 1000
+Christmas: 1000
+New Year: 1000
+Valentine's Day: 1000
+Mother's Day: 1000
+Father's Day: 1000
+Easter: 1000
+Eid: 1000
+Graduation: 1000
+New Baby: 1000
+Retirement: 1000
+== Occasions: 20000
+TOTAL 82000  dropped_dupes_or_invalid 5  categories 82

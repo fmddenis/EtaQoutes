@@ -1,0 +1,19 @@
+{
+  "name": "etaquotes",
+  "version": "1.1.0",
+  "description": "EtaQuotes: Daily Quotes (ETA brand, owned by Denis). Capacitor shell; 82,000 quotes bundled, no login, AdMob test ads (ADMOB_TESTING).",
+  "private": true,
+  "scripts": {
+    "sync": "./sync.sh",
+    "build:aab": "cd android && ./gradlew bundleRelease",
+    "build:apk": "cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor-community/admob": "^8.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}

@@ -1,0 +1,6 @@
+keys/
+android-app/keystore.properties
+release/*.aab
+release/*.apk
+android-app/node_modules
+android-app/www/
